@@ -1,0 +1,153 @@
+{
+  "project_name": "Sage & Seed",
+  "design_philosophy": {
+    "theme": "The Nurturing Garden",
+    "core_values": ["Dignity", "Connection", "Growth", "Calm"],
+    "archetype": "Organic & Earthy",
+    "vibe": "Professional healthcare meets warm hospitality. Not clinical, not sterile."
+  },
+  "typography": {
+    "font_family": {
+      "heading": "Playfair Display, serif",
+      "body": "Manrope, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "installation": "Import via Google Fonts in index.css: @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');",
+    "usage_rules": {
+      "headings": "Use Playfair Display for h1-h3. Font weights: 600 or 700. Letter-spacing: -0.02em.",
+      "body": "Use Manrope for all body text. Base size: 16px (text-base) or 18px (text-lg) for better readability for seniors.",
+      "buttons": "Manrope, weight 600, uppercase tracking-wide."
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "DEFAULT": "#5D7A68",
+        "foreground": "#FFFFFF",
+        "description": "Deep Sage Green - Trust, Nature, Calm"
+      },
+      "secondary": {
+        "DEFAULT": "#D4C5B0",
+        "foreground": "#2C2825",
+        "description": "Warm Sand/Beige - Earthy, Grounding"
+      },
+      "accent": {
+        "DEFAULT": "#C27B5D",
+        "foreground": "#FFFFFF",
+        "description": "Terracotta/Clay - Warmth, Energy (Use sparingly for CTAs)"
+      },
+      "background": {
+        "DEFAULT": "#F9FAF8",
+        "description": "Off-white/Cream - Avoid pure #FFFFFF to reduce eye strain"
+      },
+      "foreground": {
+        "DEFAULT": "#2C3E30",
+        "description": "Dark Olive/Charcoal - Softer than pure black"
+      },
+      "muted": {
+        "DEFAULT": "#E8EBE9",
+        "foreground": "#6B7C70"
+      },
+      "card": {
+        "DEFAULT": "#FFFFFF",
+        "foreground": "#2C3E30"
+      }
+    },
+    "css_variables_update": {
+      "instruction": "REPLACE the root variables in src/index.css with these values to enforce the theme.",
+      "root": {
+        "--background": "60 5% 98%",
+        "--foreground": "135 15% 20%",
+        "--card": "0 0% 100%",
+        "--card-foreground": "135 15% 20%",
+        "--popover": "0 0% 100%",
+        "--popover-foreground": "135 15% 20%",
+        "--primary": "145 15% 42%",
+        "--primary-foreground": "0 0% 100%",
+        "--secondary": "35 25% 76%",
+        "--secondary-foreground": "30 10% 15%",
+        "--muted": "140 10% 92%",
+        "--muted-foreground": "140 10% 45%",
+        "--accent": "18 45% 56%",
+        "--accent-foreground": "0 0% 100%",
+        "--destructive": "0 84.2% 60.2%",
+        "--destructive-foreground": "0 0% 98%",
+        "--border": "140 10% 85%",
+        "--input": "140 10% 85%",
+        "--ring": "145 15% 42%",
+        "--radius": "0.75rem"
+      }
+    }
+  },
+  "layout_strategies": {
+    "spacing": {
+      "base": "Use generous padding. Sections should have py-20 or py-24.",
+      "containers": "Max width container-xl (1280px) for main content. Text containers max-w-2xl for readability."
+    },
+    "grids": {
+      "marketing": "Use 'Mode A: Tetris Grid' for the 'How It Works' and 'Benefits' sections. Asymmetrical layouts create visual interest.",
+      "admin": "Use 'Mode B: Control Room' for the /admin dashboard. Dense, data-focused."
+    },
+    "shapes": {
+      "border_radius": "rounded-xl or rounded-2xl. Avoid sharp edges to maintain a 'soft/safe' feel.",
+      "decorations": "Use organic SVG shapes (blobs, waves) as background masks for images. No hard squares."
+    }
+  },
+  "components": {
+    "buttons": {
+      "style": "Pill-shaped (rounded-full).",
+      "primary": "bg-primary text-white hover:bg-primary/90 shadow-md hover:shadow-lg transition-all",
+      "secondary": "bg-white border-2 border-primary text-primary hover:bg-primary/5"
+    },
+    "cards": {
+      "style": "bg-white rounded-2xl shadow-sm border border-border/50 hover:shadow-md transition-all duration-300",
+      "content_padding": "p-8"
+    },
+    "navigation": {
+      "style": "Sticky glassmorphism header. bg-white/80 backdrop-blur-md border-b border-border/40."
+    }
+  },
+  "visual_assets": {
+    "images": [
+      {
+        "category": "Hero",
+        "url": "https://images.unsplash.com/photo-1752084794888-0b27a762b6fd?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "description": "Elderly woman smiling warmly, natural light. Use in Hero section right side.",
+        "alt": "Happy senior woman enjoying a conversation"
+      },
+      {
+        "category": "Connection",
+        "url": "https://images.unsplash.com/photo-1649567449513-d7f75c13caee?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "description": "Two people talking/connecting. Use in 'How It Works' or 'About Us'.",
+        "alt": "Volunteer connecting with a senior"
+      },
+      {
+        "category": "Texture",
+        "url": "https://images.unsplash.com/photo-1731832904917-95fa3d9d910e?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "description": "Sage leaf texture. Use as a subtle background overlay or card accent.",
+        "alt": "Natural sage leaf texture"
+      }
+    ],
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5px (light/elegant). Color: text-primary."
+    }
+  },
+  "accessibility_rules": {
+    "contrast": "Ensure all text meets WCAG AA. Use the dark olive foreground on the off-white background.",
+    "font_size": "Minimum body text size: 18px (text-lg) for main content to support senior readability.",
+    "interactive": "All buttons must have a distinct hover and focus state. Focus rings should be 'ring-offset-2 ring-2 ring-primary'."
+  },
+  "admin_panel": {
+    "route": "/admin",
+    "visibility": "Hidden. No link in main navigation or footer.",
+    "style": "Simplified dashboard. Sidebar navigation. High contrast data tables for News/Research management."
+  },
+  "universal_guidelines": [
+    "Do not use gradients for text.",
+    "Do not use pure black (#000000).",
+    "Ensure all images have alt text.",
+    "Use 'data-testid' on all interactive elements.",
+    "Mobile-first responsive design is mandatory."
+  ]
+}
